@@ -1,11 +1,3 @@
-Here is a **clean, sharp, professional, 1–2 YOE Data Engineer–level README.md** for your **Kafka Real-Time Streaming Project**.
-It follows the same style and structure as your Airflow–Glue README so your GitHub looks consistent and polished.
-
-Copy–paste directly.
-
----
-
-```markdown
 # Real-Time Stream Analytics using Apache Kafka (EC2 + Athena)
 
 This project implements a real-time data ingestion pipeline using **Apache Kafka** hosted on an AWS EC2 instance.  
