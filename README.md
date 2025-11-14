@@ -233,15 +233,4 @@ GitHub: [gnanaprakashn](https://github.com/gnanaprakashn)
 
 MIT © 2025
 
-```
 
----
-
-If you want, I can also:
-
-🔥 **Write the README for your Snowflake ingestion project**  
-🔥 **Write the README for your Lambda Job Recommendation project**  
-🔥 **Write the README for your Hadoop migration project**  
-
-Just tell me which one next.
-```
